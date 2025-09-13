@@ -1,0 +1,4 @@
+Jul 24 09:17:47.227775 rcpd[826942:827476:0:0]: rsvp2::Psb      < GetProtectionRestorationRole
+Jul 24 09:17:47.227790 rcpd[826942:827476:0:0]: rsvp2::If      D Some debug message
+Jul 24 09:17:47.227888 kernel[0:0:0:0]: rts_rsvp_ng_callback < Post-nexthop event
+Jul 24 09:17:47.227999 rcpd[826942:827476:0:0]: rsvp2::Psb      > GetNextHop
